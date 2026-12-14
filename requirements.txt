@@ -7,3 +7,4 @@ requests
 nbformat
 notebook
 ipykernel
+statsmodels

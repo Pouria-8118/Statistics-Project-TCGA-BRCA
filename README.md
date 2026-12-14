@@ -2,7 +2,7 @@
 
 Individual statistics project on TCGA-BRCA (clinical and RNA-Seq data from the NCI Genomic Data Commons, open-access files).
 
-> **Status:** Phase 2 (probability and distributions).
+> **Status:** Phase 3 (statistical inference).
 
 This project follows **Path B (TCGA-BRCA: Clinical + RNA-Seq)**, combining patient-level clinical and RNA-Seq data.
 
@@ -29,6 +29,8 @@ The unit of analysis is the patient. Raw data are not included in this repositor
 
 ![Relation with the proliferation score within receptor groups](figures/phase2/07_relations_within_groups.png)
 
+![Group means of the proliferation score, quantile-quantile plot and Tukey intervals across receptor subtypes](figures/phase3/11_anova.png)
+
 ## Repository structure
 
 ```text
@@ -39,9 +41,11 @@ data/
 figures/
   phase1/         figures from notebooks 01-04
   phase2/         figures from notebooks 05-07
+  phase3/         figures from notebooks 08-12
 notebooks/
   phase1/         notebooks 01-04
   phase2/         notebooks 05-07
+  phase3/         notebooks 08-12
   exports/        HTML exports of the executed notebooks, by phase
 reports/          phase reports (PDF)
 PROJECT_CARD.md   project definition
@@ -59,15 +63,20 @@ requirements.txt  Python dependencies
 | `05_events_conditional_probability` | Events, joint and conditional probabilities, independence, Bayes' rule |
 | `06_distributions_binomial_moments` | Distributions, normal check, binomial model, expectation and variance |
 | `07_covariance_relationships` | Covariance and correlation, overall and within receptor groups |
+| `08_estimation_sampling_ci` | Pre-specified inference plan, estimators, sampling distribution, confidence intervals and their coverage |
+| `09_bootstrap_site_sensitivity` | Patient-level bootstrap (percentile and BCa) against standard intervals, cluster bootstrap by tissue source site |
+| `10_two_group_comparisons` | ER-negative vs ER-positive and HER2-positive vs HER2-negative: Welch and Mann-Whitney tests, effect sizes, proportions |
+| `11_anova_receptor_subtypes` | One-way ANOVA across three receptor subtypes, assumption checks, Welch ANOVA, Kruskal-Wallis, Tukey |
+| `12_multiple_testing_results` | 22 pre-specified genes with Benjamini-Hochberg, permutation experiment, table of all phase 3 results |
 
 ## Reproducing
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook notebooks/phase1/   # then notebooks/phase2/
+jupyter notebook notebooks/phase1/   # then notebooks/phase2/ and notebooks/phase3/
 ```
 
-Place the GDC downloads in `data/raw/` as described in [`data/README.md`](data/README.md) and run the notebooks 01 to 04 in order. Notebooks 05 to 07 read only `data/processed/analysis_table.csv`, written by notebook 04. Notebook 01 queries the GDC API only if its aliquot cache is missing; notebook 03 reads all 1,095 selected RNA files on its first run.
+Place the GDC downloads in `data/raw/` as described in [`data/README.md`](data/README.md) and run the notebooks 01 to 04 in order. Notebooks 05 to 11 read only `data/processed/analysis_table.csv`, written by notebook 04. Notebook 12 also reads `data/processed/molecular_patient.csv` (notebook 03) and the result tables of notebooks 08 to 11, so notebooks 08 to 12 are run in order. Notebook 01 queries the GDC API only if its aliquot cache is missing; notebook 03 reads all 1,095 selected RNA files on its first run.
 
 ## References
 
