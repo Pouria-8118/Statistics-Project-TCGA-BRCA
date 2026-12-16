@@ -32,6 +32,12 @@ Raw data are not stored in this repository. This file documents the source, the 
 | `clinical_patient.csv`, `tumor_nuclei_by_sample.csv` | 02 | one clinical row per patient; tumour-nuclei % per sample |
 | `rna_qc.csv`, `rna_panel_tpm.csv`, `molecular_patient.csv` | 03 | file quality; gene TPM values; log2 values and scores |
 | `analysis_table.csv`, `flow_cohort.csv` | 04 | final patient-level table (`in_cohort` flag); cohort counts |
+| `phase3_08_estimates.csv` | 08 | point estimates and confidence intervals |
+| `phase3_09_estimates.csv` | 09 | standard, percentile and BCa/BC bootstrap intervals |
+| `phase3_10_tests.csv` | 10 | two-group comparisons, effect sizes and proportions |
+| `phase3_11_tests.csv` | 11 | ANOVA, robust tests and pairwise comparisons |
+| `phase3_12_genes.csv` | 12 | one test per gene with raw and adjusted *p*-values |
+| `phase3_results.csv` | 12 | all phase 3 results in one table (read from the files of notebooks 08 to 11) |
 
 ## Processing rules
 - **One RNA file per patient:** smallest sample ID, then smallest aliquot ID, then file ID. The 16 unused files stay listed in `rna_selection_audit.csv`.
