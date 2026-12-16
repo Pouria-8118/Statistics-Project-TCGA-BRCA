@@ -37,7 +37,7 @@ The unit of analysis is the patient. Raw data are not included in this repositor
 data/
   metadata/       GDC manifest and sample sheet
   raw/            GDC downloads (not tracked)
-  processed/      tables produced by the notebooks (not tracked)
+  processed/      tables produced by the notebooks
 figures/
   phase1/         figures from notebooks 01-04
   phase2/         figures from notebooks 05-07

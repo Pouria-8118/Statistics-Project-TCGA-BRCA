@@ -1,0 +1,33 @@
+variable,valid_records,missing_records,patients_with_value,unique_values,most_common_values
+follow_ups.adverse_event,0,9427,0,0,{}
+follow_ups.adverse_event_grade,0,9427,0,0,{}
+follow_ups.days_to_adverse_event,0,9427,0,0,{}
+follow_ups.days_to_first_event,0,9427,0,0,{}
+follow_ups.days_to_follow_up,3362,6065,1096,1364,"{'0': 84, '10': 36, '365': 16, '385': 16, '396': 14, '30': 13, '34': 11, '7': 11}"
+follow_ups.days_to_imaging,0,9427,0,0,{}
+follow_ups.days_to_progression,87,9340,66,78,"{'301': 4, '1351': 2, '192': 2, '524': 2, '443': 2, '188': 2, '790': 2, '729': 1}"
+follow_ups.days_to_progression_free,0,9427,0,0,{}
+follow_ups.days_to_recurrence,29,9398,25,28,"{'596': 2, '136': 1, '155': 1, '181': 1, '3287': 1, '301': 1, '746': 1, '1516': 1}"
+follow_ups.disease_response,2972,6455,1060,2,"{'TF-Tumor Free': 2684, 'WT-With Tumor': 288}"
+follow_ups.ecog_performance_status,0,9427,0,0,{}
+follow_ups.evidence_of_progression_type,0,9427,0,0,{}
+follow_ups.evidence_of_recurrence_type,0,9427,0,0,{}
+follow_ups.first_event,0,9427,0,0,{}
+follow_ups.histologic_progression,0,9427,0,0,{}
+follow_ups.imaging_anatomic_site,0,9427,0,0,{}
+follow_ups.imaging_findings,0,9427,0,0,{}
+follow_ups.imaging_result,0,9427,0,0,{}
+follow_ups.imaging_suv,0,9427,0,0,{}
+follow_ups.imaging_suv_max,0,9427,0,0,{}
+follow_ups.imaging_type,0,9427,0,0,{}
+follow_ups.karnofsky_performance_status,0,9427,0,0,{}
+follow_ups.progression_or_recurrence,141,9286,96,1,{'Yes': 141}
+follow_ups.progression_or_recurrence_anatomic_site,109,9318,77,15,"{'Bone, NOS': 41, 'Liver': 18, 'Lung, NOS': 17, 'Thorax, NOS': 8, 'Brain, NOS': 6, 'Intrathoracic lymph nodes': 5, 'Breast, NOS': 5, 'Skin, NOS': 2}"
+follow_ups.progression_or_recurrence_type,119,9308,85,2,"{'Distant': 89, 'Locoregional': 30}"
+follow_ups.recist_targeted_regions_number,0,9427,0,0,{}
+follow_ups.recist_targeted_regions_sum,0,9427,0,0,{}
+follow_ups.timepoint_category,3367,6060,1096,3,"{'Follow-up': 2131, 'Last Contact': 1095, 'Post Initial Treatment': 141}"
+follow_ups.treatment_emergent_adverse_event,0,9427,0,0,{}
+follow_ups.year_of_follow_up,0,9427,0,0,{}
+molecular_tests.timepoint_category,0,9427,0,0,{}
+other_clinical_attributes.timepoint_category,1023,8404,1023,1,{'Initial Diagnosis': 1023}

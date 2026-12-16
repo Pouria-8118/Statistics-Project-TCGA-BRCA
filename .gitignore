@@ -4,4 +4,3 @@ __pycache__/
 *.partial
 *.log
 data/raw/
-data/processed/

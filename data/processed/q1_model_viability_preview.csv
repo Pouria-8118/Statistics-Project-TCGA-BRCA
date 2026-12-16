@@ -1,0 +1,4 @@
+model,n,predictors,R2,adj_R2,CV_R2_5fold
+Clinical-only,940,4,0.131,0.127,0.124
+Molecular-only,940,5,0.094,0.09,0.087
+Integrated,940,9,0.151,0.143,0.139

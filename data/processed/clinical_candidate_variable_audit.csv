@@ -1,0 +1,132 @@
+table,variable,rows_with_values,patients_with_values,distinct_values,patients_with_conflicts,most_common_values
+clinical,diagnoses.ajcc_clinical_stage,0,0,0,0,{}
+clinical,diagnoses.ajcc_pathologic_stage,4978,1086,14,21,"{'Stage IIA': 1566, 'Stage IIB': 1254, 'Stage IIIA': 795, 'Stage IIIC': 364, 'Stage I': 353, 'Stage IA': 349, 'Stage IIIB': 89, 'Stage IV': 77}"
+clinical,diagnoses.ajcc_serum_tumor_markers,0,0,0,0,{}
+clinical,diagnoses.ann_arbor_clinical_stage,0,0,0,0,{}
+clinical,diagnoses.ann_arbor_pathologic_stage,0,0,0,0,{}
+clinical,diagnoses.burkitt_lymphoma_clinical_variant,0,0,0,0,{}
+clinical,diagnoses.classification_of_tumor,5497,1096,6,173,"{'primary': 4946, 'metastasis': 228, 'Prior primary': 102, 'Synchronous primary': 98, 'recurrence': 81, 'Subsequent Primary': 42}"
+clinical,diagnoses.cog_liver_stage,0,0,0,0,{}
+clinical,diagnoses.cog_renal_stage,0,0,0,0,{}
+clinical,diagnoses.days_to_recurrence,0,0,0,0,{}
+clinical,diagnoses.diagnosis_is_primary_disease,5543,1096,2,182,"{'true': 4946, 'false': 597}"
+clinical,diagnoses.double_expressor_lymphoma,0,0,0,0,{}
+clinical,diagnoses.double_hit_lymphoma,0,0,0,0,{}
+clinical,diagnoses.enneking_msts_grade,0,0,0,0,{}
+clinical,diagnoses.enneking_msts_metastasis,0,0,0,0,{}
+clinical,diagnoses.enneking_msts_stage,0,0,0,0,{}
+clinical,diagnoses.enneking_msts_tumor_site,0,0,0,0,{}
+clinical,diagnoses.ensat_pathologic_stage,0,0,0,0,{}
+clinical,diagnoses.figo_stage,4,1,1,0,{'Stage IB2': 4}
+clinical,diagnoses.gleason_grade_group,0,0,0,0,{}
+clinical,diagnoses.gleason_grade_tertiary,0,0,0,0,{}
+clinical,diagnoses.igcccg_stage,0,0,0,0,{}
+clinical,diagnoses.inpc_grade,0,0,0,0,{}
+clinical,diagnoses.inpc_histologic_group,0,0,0,0,{}
+clinical,diagnoses.inrg_stage,0,0,0,0,{}
+clinical,diagnoses.inss_stage,0,0,0,0,{}
+clinical,diagnoses.irs_stage,0,0,0,0,{}
+clinical,diagnoses.iss_stage,0,0,0,0,{}
+clinical,diagnoses.laterality,5078,1096,2,42,"{'Left': 2635, 'Right': 2443}"
+clinical,diagnoses.margin_distance,0,0,0,0,{}
+clinical,diagnoses.margins_involved_site,0,0,0,0,{}
+clinical,diagnoses.masaoka_stage,0,0,0,0,{}
+clinical,diagnoses.max_tumor_bulk_site,0,0,0,0,{}
+clinical,diagnoses.metastasis_at_diagnosis,1911,410,2,0,"{'No Metastasis': 1760, 'Metastasis, NOS': 151}"
+clinical,diagnoses.primary_gleason_grade,0,0,0,0,{}
+clinical,diagnoses.prior_treatment,5335,1095,2,115,"{'No': 4887, 'Yes': 448}"
+clinical,diagnoses.progression_or_recurrence,0,0,0,0,{}
+clinical,diagnoses.secondary_gleason_grade,0,0,0,0,{}
+clinical,diagnoses.tumor_burden,0,0,0,0,{}
+clinical,diagnoses.tumor_confined_to_organ_of_origin,0,0,0,0,{}
+clinical,diagnoses.tumor_depth,0,0,0,0,{}
+clinical,diagnoses.tumor_focality,0,0,0,0,{}
+clinical,diagnoses.tumor_grade,0,0,0,0,{}
+clinical,diagnoses.tumor_grade_category,0,0,0,0,{}
+clinical,diagnoses.tumor_of_origin,309,85,85,0,"{'TCGA-A2-A3XU_diagnosis': 15, 'TCGA-GM-A2DA_diagnosis': 12, 'TCGA-A2-A04P_diagnosis': 12, 'TCGA-GM-A2D9_diagnosis': 9, 'TCGA-E9-A2JS_diagnosis': 9, 'TCGA-E9-A1N6_diagnosis': 9, 'TCGA-E2-A152_diagnosis': 9, 'TCGA-A2-A3XY_diagnosis': 9}"
+clinical,diagnoses.tumor_regression_grade,0,0,0,0,{}
+clinical,diagnoses.uicc_clinical_stage,0,0,0,0,{}
+clinical,diagnoses.uicc_pathologic_stage,0,0,0,0,{}
+clinical,diagnoses.who_cns_grade,0,0,0,0,{}
+clinical,diagnoses.who_nte_grade,0,0,0,0,{}
+clinical,diagnoses.wilms_tumor_histologic_subtype,0,0,0,0,{}
+clinical,treatments.chemo_concurrent_to_radiation,0,0,0,0,{}
+clinical,treatments.clinical_trial_indicator,1084,375,2,11,"{'No': 991, 'Yes': 93}"
+clinical,treatments.course_number,266,254,3,5,"{'1.0': 256, '2.0': 8, '3.0': 2}"
+clinical,treatments.days_to_treatment_end,2428,713,577,487,"{'122': 30, '147': 26, '153': 25, '134': 24, '155': 24, '151': 24, '140': 23, '162': 22}"
+clinical,treatments.days_to_treatment_start,2973,805,554,600,"{'61': 49, '31': 43, '50': 43, '62': 38, '63': 37, '0': 33, '105': 32, '55': 29}"
+clinical,treatments.drug_category,0,0,0,0,{}
+clinical,treatments.embolic_agent,0,0,0,0,{}
+clinical,treatments.initial_disease_status,1540,1094,3,86,"{'Initial Diagnosis': 1179, 'Progressive Disease': 201, 'Recurrent Disease': 160}"
+clinical,treatments.lesions_treated_number,0,0,0,0,{}
+clinical,treatments.margin_distance,0,0,0,0,{}
+clinical,treatments.margin_status,1076,1026,3,46,"{'Uninvolved': 963, 'Involved': 81, 'Indeterminate': 32}"
+clinical,treatments.margins_involved_site,0,0,0,0,{}
+clinical,treatments.number_of_cycles,888,312,27,98,"{'4': 491, '6': 121, '3': 67, '1': 49, '12': 33, '8': 30, '2': 28, '5': 26}"
+clinical,treatments.number_of_fractions,442,387,47,35,"{'33.0': 101, '25.0': 61, '28.0': 60, '30.0': 59, '36.0': 17, '10.0': 15, '20.0': 15, '5.0': 14}"
+clinical,treatments.prescribed_dose,1033,371,243,237,"{'1.0': 144, '20.0': 129, '600.0': 72, '60.0': 63, '175.0': 44, '2.5': 31, '25.0': 26, '100.0': 19}"
+clinical,treatments.prescribed_dose_units,1033,371,10,131,"{'mg': 485, 'mg/day': 307, 'mg/m2': 207, 'mg/kg': 17, 'mg/m2/day': 7, 'ug': 4, 'mg/m2/wk': 2, 'AUC': 2}"
+clinical,treatments.pretreatment,0,0,0,0,{}
+clinical,treatments.protocol_identifier,0,0,0,0,{}
+clinical,treatments.radiosensitizing_agent,0,0,0,0,{}
+clinical,treatments.reason_treatment_ended,0,0,0,0,{}
+clinical,treatments.reason_treatment_not_given,0,0,0,0,{}
+clinical,treatments.regimen_or_line_of_therapy,11,5,3,0,"{'AC regimen': 4, 'TC': 4, 'TCH': 3}"
+clinical,treatments.residual_disease,0,0,0,0,{}
+clinical,treatments.route_of_administration,1280,421,6,186,"{'Intravenous': 875, 'Oral': 381, 'Intramuscular': 12, 'Subcutaneous': 8, 'Intravenous|Oral': 3, 'Intravenous|Intramuscular': 1}"
+clinical,treatments.submitter_id,5509,1097,5509,1029,"{'TCGA-E2-A1IU_treatment2': 1, 'TCGA-E2-A1IU_treatment': 1, 'TCGA-E2-A1IU_treatment3': 1, 'TCGA-A1-A0SB_treatment': 1, 'TCGA-A2-A04W_treatment5': 1, 'TCGA-A2-A04W_treatment3': 1, 'TCGA-A2-A04W_treatment': 1, 'TCGA-A2-A04W_treatment7': 1}"
+clinical,treatments.therapeutic_agents,2446,774,63,590,"{'Cyclophosphamide': 523, 'Tamoxifen': 261, 'Anastrozole': 255, 'Paclitaxel': 232, 'Doxorubicin': 200, 'Docetaxel': 192, 'Doxorubicin Hydrochloride': 174, 'Fluorouracil': 106}"
+clinical,treatments.therapeutic_levels_achieved,0,0,0,0,{}
+clinical,treatments.therapeutic_target_level,0,0,0,0,{}
+clinical,treatments.timepoint_category,0,0,0,0,{}
+clinical,treatments.treatment_anatomic_sites,1849,1095,11,550,"{'Breast': 1163, 'Primary Tumor Field': 451, 'Regional Site': 121, 'Locoregional Site': 77, 'Distant Site': 20, 'Body, total': 12, 'Lymph Node|Thymus': 1, 'Stomach': 1}"
+clinical,treatments.treatment_dose,1278,545,532,282,"{'6040': 75, '6000': 57, '5040': 53, '5000': 34, '60': 28, '1': 27, '4500': 23, '50': 19}"
+clinical,treatments.treatment_dose_max,0,0,0,0,{}
+clinical,treatments.treatment_dose_units,1278,545,9,173,"{'mg': 682, 'cGy': 427, 'Gy': 98, 'mg/day': 53, 'mg/m2': 9, 'ug': 4, 'mg/wk': 3, 'mg/kg': 1}"
+clinical,treatments.treatment_duration,0,0,0,0,{}
+clinical,treatments.treatment_effect,0,0,0,0,{}
+clinical,treatments.treatment_effect_indicator,0,0,0,0,{}
+clinical,treatments.treatment_frequency,0,0,0,0,{}
+clinical,treatments.treatment_id,5509,1097,5509,1029,"{'1b884f21-eb24-467f-aba2-208af17070b9': 1, '27868bc3-23c8-5e85-a0e2-314e6cdf9b2a': 1, 'aedf144c-6b7b-4d76-a3cb-4271aef10f1d': 1, '0a534cae-de91-5e77-a3e7-b52d46bd3966': 1, '024faa94-ec57-4d14-b919-62dcab409958': 1, '4872d520-0ab7-433d-99c4-2e9e70f1cf2c': 1, '50e2a62a-b545-59e8-98a8-643efd56ee90': 1, '71f20660-506d-4b9c-bb9c-97f316588853': 1}"
+clinical,treatments.treatment_intent_type,3502,1096,7,834,"{'Adjuvant': 2337, 'First-Line Therapy': 1094, 'Re-Excision': 56, 'Palliative': 9, 'Neoadjuvant': 3, 'Maintenance Therapy': 2, 'Prevention': 1}"
+clinical,treatments.treatment_or_therapy,5411,1094,2,530,"{'yes': 4533, 'no': 878}"
+clinical,treatments.treatment_outcome,1396,602,5,137,"{'Complete Response': 770, 'Treatment Ongoing': 499, 'Progressive Disease': 66, 'Stable Disease': 45, 'Partial Response': 16}"
+clinical,treatments.treatment_outcome_duration,0,0,0,0,{}
+clinical,treatments.treatment_type,5509,1097,15,1027,"{'Chemotherapy': 1651, 'Surgery, NOS': 1309, 'Radiation Therapy, NOS': 709, 'Hormone Therapy': 673, 'Radiation, External Beam': 588, 'Pharmaceutical Therapy, NOS': 468, 'Immunotherapy (Including Vaccines)': 37, 'Targeted Molecular Therapy': 31}"
+clinical,treatments.treatment_type_administered,0,0,0,0,{}
+pathology_detail,pathology_details.circumferential_resection_margin,0,0,0,0,{}
+pathology_detail,pathology_details.greatest_tumor_dimension,0,0,0,0,{}
+pathology_detail,pathology_details.gross_tumor_weight,0,0,0,0,{}
+pathology_detail,pathology_details.histologic_progression_type,0,0,0,0,{}
+pathology_detail,pathology_details.lymph_node_dissection_method,0,0,0,0,{}
+pathology_detail,pathology_details.lymph_node_dissection_site,0,0,0,0,{}
+pathology_detail,pathology_details.lymph_node_involved_site,0,0,0,0,{}
+pathology_detail,pathology_details.lymph_node_involvement,0,0,0,0,{}
+pathology_detail,pathology_details.lymph_nodes_positive,934,934,31,0,"{'0': 458, '1': 158, '2': 90, '3': 52, '4': 35, '5': 27, '6': 19, '8': 12}"
+pathology_detail,pathology_details.lymph_nodes_removed,0,0,0,0,{}
+pathology_detail,pathology_details.lymph_nodes_tested,970,970,42,0,"{'2': 116, '1': 87, '3': 69, '4': 68, '10': 65, '14': 40, '15': 39, '5': 38}"
+pathology_detail,pathology_details.lymphatic_invasion_present,0,0,0,0,{}
+pathology_detail,pathology_details.margin_status,0,0,0,0,{}
+pathology_detail,pathology_details.micrometastasis_present,729,729,2,0,"{'No': 467, 'Yes': 262}"
+pathology_detail,pathology_details.non_nodal_tumor_deposits,0,0,0,0,{}
+pathology_detail,pathology_details.percent_tumor_invasion,0,0,0,0,{}
+pathology_detail,pathology_details.percent_tumor_nuclei,0,0,0,0,{}
+pathology_detail,pathology_details.perineural_invasion_present,0,0,0,0,{}
+pathology_detail,pathology_details.peripancreatic_lymph_nodes_positive,0,0,0,0,{}
+pathology_detail,pathology_details.peripancreatic_lymph_nodes_tested,0,0,0,0,{}
+pathology_detail,pathology_details.residual_tumor,0,0,0,0,{}
+pathology_detail,pathology_details.residual_tumor_measurement,0,0,0,0,{}
+pathology_detail,pathology_details.tumor_basal_diameter,0,0,0,0,{}
+pathology_detail,pathology_details.tumor_burden,0,0,0,0,{}
+pathology_detail,pathology_details.tumor_depth_descriptor,0,0,0,0,{}
+pathology_detail,pathology_details.tumor_depth_measurement,0,0,0,0,{}
+pathology_detail,pathology_details.tumor_infiltrating_lymphocytes,0,0,0,0,{}
+pathology_detail,pathology_details.tumor_infiltrating_macrophages,0,0,0,0,{}
+pathology_detail,pathology_details.tumor_largest_dimension_diameter,0,0,0,0,{}
+pathology_detail,pathology_details.tumor_length_measurement,0,0,0,0,{}
+pathology_detail,pathology_details.tumor_level_prostate,0,0,0,0,{}
+pathology_detail,pathology_details.tumor_shape,0,0,0,0,{}
+pathology_detail,pathology_details.tumor_thickness,0,0,0,0,{}
+pathology_detail,pathology_details.tumor_width_measurement,0,0,0,0,{}
+pathology_detail,pathology_details.vascular_invasion_present,0,0,0,0,{}
+pathology_detail,pathology_details.vascular_invasion_type,0,0,0,0,{}

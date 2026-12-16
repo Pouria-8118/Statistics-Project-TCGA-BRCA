@@ -1,0 +1,11 @@
+id,quantity,method,statistic,df,p_value,estimate,ci_low,ci_high,p_note
+C5,Proliferation score by receptor subtype,classical one-way ANOVA,121.69362096522619,"2, 937",1.0387639728001945e-47,,,,
+C5,Proliferation score by receptor subtype,Welch ANOVA,121.4985224198323,"2, 347.7",9.69258564380443e-41,,,,
+C5,Proliferation score by receptor subtype,Kruskal-Wallis,194.4369509459534,2,6.005546901665893e-43,,,,
+C5,Proliferation score by receptor subtype,eta-squared (patient bootstrap CI),,,,0.20619270802385767,0.15948060221143967,0.25662006555590355,
+C5,HER2-positive - HR+/HER2-,Tukey HSD,,,1e-10,0.5713991326509689,0.3792536455834761,0.7635446197184617,p < 1e-10
+C5,HER2-positive - HR+/HER2-,"Welch t, Holm-adjusted",,,1.0442258492927081e-13,0.5713991326509689,0.4279202942960443,0.7148779710058935,
+C5,Triple-negative - HR+/HER2-,Tukey HSD,,,1e-10,1.307062256008698,1.1045382980295186,1.5095862139878773,p < 1e-10
+C5,Triple-negative - HR+/HER2-,"Welch t, Holm-adjusted",,,5.781024327897803e-37,1.307062256008698,1.136751511765346,1.47737300025205,
+C5,Triple-negative - HER2-positive,Tukey HSD,,,1e-10,0.7356631233577291,0.48923134550628095,0.9820949012091773,p < 1e-10
+C5,Triple-negative - HER2-positive,"Welch t, Holm-adjusted",,,3.6593115315283914e-13,0.7356631233577291,0.5450416735291033,0.9262845731863549,

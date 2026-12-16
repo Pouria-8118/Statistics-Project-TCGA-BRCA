@@ -1,0 +1,4 @@
+receptor,contrast,n_a,n_b,median_diff,cohens_d,prob_superiority(a>b)
+ER,Negative vs Positive,236,800,0.927,0.787,0.716
+PR,Negative vs Positive,342,694,0.714,0.643,0.677
+HER2,Negative vs Positive,771,184,-0.285,-0.254,0.428

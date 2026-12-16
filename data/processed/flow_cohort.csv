@@ -1,0 +1,6 @@
+step,patients,dropped
+RNA patients (one file each),1095,
+ER known,1036,59.0
+... and PR known,1029,7.0
+... and HER2 known,940,89.0
+... and age known,940,0.0

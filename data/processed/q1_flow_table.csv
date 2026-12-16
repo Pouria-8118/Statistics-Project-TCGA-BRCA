@@ -1,0 +1,6 @@
+step,patients_remaining,dropped_at_step
+RNA patients (1 file each),1095,
+... ER status known,1036,59.0
+... and PR status known,1029,7.0
+... and HER2 status known,940,89.0
+... and age known,940,0.0

@@ -1,0 +1,16 @@
+id,quantity,estimate,method,ci_low,ci_high,statistic,df,p_value,es_name,es_value,es_low,es_high
+C1,Proliferation score: ER-negative - ER-positive,1.08270540316669,Welch t,0.9359633725959777,1.2294474337374024,14.510015665114494,359.6351696376066,7.049258831310005e-38,Hedges g,1.0974725867905444,0.9366686760157512,1.2582764975653375
+C1,Proliferation score: ER-negative - ER-positive,,Mann-Whitney U,,,121779.0,,1.2144466607104071e-37,prob. of superiority,0.7890511611030478,,
+C1,Proliferation score: ER-negative - ER-positive,1.08270540316669,patient bootstrap,0.933763166237712,1.225670698963004,,,,,,,
+C1,Proliferation score: ER-negative - ER-positive,1.08270540316669,site bootstrap (sensitivity),0.9489566611725628,1.1960277139855324,,,,,,,
+C2,ERBB2: HER2-positive - HER2-negative,2.2235079249607264,Welch t,1.9215140067577494,2.5255018431637035,14.516858318111872,204.0053780087817,2.8878384276706447e-33,Hedges g,1.7480754538799905,1.5680233956862235,1.9281275120737575
+C2,ERBB2: HER2-positive - HER2-negative,,Mann-Whitney U,,,111990.0,,4.453362174398353e-39,prob. of superiority,0.8117805677172432,,
+C2,ERBB2: HER2-positive - HER2-negative,2.2235079249607264,patient bootstrap,1.9244263548928302,2.5300167323825455,,,,,,,
+C2,ERBB2: HER2-positive - HER2-negative,2.2235079249607264,site bootstrap (sensitivity),1.6503807704360078,2.886687918911546,,,,,,,
+C3,Luminal score: ER-negative - ER-positive,-1.696487379229909,Welch t,-1.7849086500339613,-1.608066108425857,-37.75687371576784,300.2635060210375,4.7761430998166975e-116,Hedges g,-3.262603414354369,-3.475082120956385,-3.050124707752353
+C3,Luminal score: ER-negative - ER-positive,,Mann-Whitney U,,,5740.0,,1.1188308645064625e-93,prob. of superiority,0.037191582002902755,,
+C3,Luminal score: ER-negative - ER-positive,-1.696487379229909,patient bootstrap,-1.7828600676598638,-1.6072412660890096,,,,,,,
+C3,Luminal score: ER-negative - ER-positive,-1.696487379229909,site bootstrap (sensitivity),-1.8005247464442276,-1.5754374577069286,,,,,,,
+C4,High proliferation: ER-negative vs ER-positive,0.40198009537632184,difference (newcomb),0.3336354887113011,0.46063025665548735,106.12274517934894,1.0,6.930655789956469e-25,,,,
+C4,High proliferation: ER-negative vs ER-positive,1.9820184880334306,risk ratio (log-adjusted),1.7773091410438941,2.2083494467721114,,,,,,,
+C4,High proliferation: ER-negative vs ER-positive,6.204697986577184,odds ratio (logit),4.26687014168153,9.022603413344836,,,,,,,

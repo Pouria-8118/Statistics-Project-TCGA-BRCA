@@ -1,0 +1,6 @@
+step,count,note
+RNA-Seq files on disk (matched 1:1 to the sample sheet),1111,
+unique samples,1106,
+unique patients,1095,analysis unit
+files selected (one per patient),1095,rule in section 4
+files not selected,16,another sample of the same patient: 11; second aliquot of the selected sample: 5
