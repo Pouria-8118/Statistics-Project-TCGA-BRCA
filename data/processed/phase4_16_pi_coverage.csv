@@ -1,0 +1,5 @@
+,n,coverage,below_interval,above_interval
+HER2-positive,182,0.989010989010989,0,2
+HR+/HER2-,599,0.9348914858096828,27,12
+Triple-negative,159,0.9685534591194969,5,0
+All patients,940,0.951063829787234,32,14
