@@ -40,7 +40,7 @@ Raw data are not stored in this repository. This file documents the source, the 
 | `phase3_results.csv` | 12 | all phase 3 results in one table (read from the files of notebooks 08 to 11) |
 | `phase4_13_simple.csv` | 13 | simple regression: coefficients with classical and HC3 intervals |
 | `phase4_14_coefficients.csv`, `phase4_14_models.csv`, `phase4_14_partial_f.csv` | 14 | coefficients of the three models; fit measures; partial F tests |
-| `phase4_15_quadratic.csv`, `phase4_15_shape_comparison.csv` | 15 | squared luminal-score term and its effect on the model comparison |
+| `phase4_15_quadratic.csv`, `phase4_15_quadratic_coefficients.csv`, `phase4_15_shape_comparison.csv` | 15 | squared luminal-score term: adoption rule, coefficients, model comparison |
 | `phase4_15_influence.csv`, `phase4_15_vif.csv` | 15 | fit with and without flagged patients; variance inflation factors |
 | `phase4_16_intervals.csv`, `phase4_16_pi_coverage.csv` | 16 | confidence and prediction intervals; coverage of the prediction intervals |
 | `phase4_16_bootstrap.csv`, `phase4_16_site.csv`, `phase4_16_nuclei.csv` | 16 | patient bootstrap; site-clustered errors; model with tumour-nuclei % |

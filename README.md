@@ -39,7 +39,7 @@ The unit of analysis is the patient. Raw data are not included in this repositor
 | Molecular-only | luminal score, *ERBB2* | 0.202 | 0.970 |
 | Integrated | all six | 0.230 | 0.955 |
 
-The molecular variables add ΔR² = 0.015 to the clinical model (patient bootstrap 95% interval 0.004 to 0.035), or 0.030 when a squared luminal-score term is included. The addition is clear but small, and most of the variance remains unexplained. These are associations in an observational cohort.
+The molecular variables add ΔR² = 0.015 to the clinical model (patient bootstrap 95% interval 0.004 to 0.035), or 0.029 when a squared luminal-score term is included. The addition is clear but small, and most of the variance remains unexplained. These are associations in an observational cohort.
 
 ![Coefficients of the three models with 95% confidence intervals](figures/phase4/14_coefficients.png)
 
