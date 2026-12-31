@@ -7813,7 +7813,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [1]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [9]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
@@ -7885,7 +7885,7 @@ a.anchor-link {
 <h2 id="1.-Confidence-interval-for-a-mean,-prediction-interval-for-a-new-patient">1. Confidence interval for a mean, prediction interval for a new patient<a class="anchor-link" href="#1.-Confidence-interval-for-a-mean,-prediction-interval-for-a-new-patient">¶</a></h2><p>At predictor values x₀, the <strong>confidence interval</strong> covers the mean score of all patients with those values; its width reflects only the uncertainty of the coefficients. The <strong>prediction interval</strong> covers the score of one new patient; it also includes the spread of patients around the mean (s²), so it is much wider and does not shrink towards zero as n grows.</p>
 <p>With x₀ the vector of predictor values, s the residual SD and X the design matrix:</p>
 <p>CI: ŷ₀ ± t · s · √(x₀ᵀ(XᵀX)⁻¹x₀),    PI: ŷ₀ ± t · s · √(1 + x₀ᵀ(XᵀX)⁻¹x₀).</p>
-<p>Both formulas assume constant residual variance. Because notebook 15 found it not to hold exactly, the CI of the mean is also computed with HC3 standard errors.</p>
+<p>Both formulas assume constant residual variance; the prediction interval also assumes approximately normal errors. Because notebook 15 found it not to hold exactly, the CI of the mean is also computed with HC3 standard errors.</p>
 <p>Two profiles, chosen by rule: age at the cohort median, and luminal score and <em>ERBB2</em> at the medians of the receptor group.</p>
 </div>
 </div>
@@ -7895,7 +7895,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [2]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [10]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">groups</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"ER+ / PR+ / HER2−"</span><span class="p">:</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="s2">"Triple-negative"</span><span class="p">:</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)}</span>
@@ -7928,6 +7928,8 @@ a.anchor-link {
 <span class="n">intervals</span><span class="p">[</span><span class="s2">"PI_width"</span><span class="p">]</span> <span class="o">=</span> <span class="n">intervals</span><span class="p">[</span><span class="s2">"PI_high"</span><span class="p">]</span> <span class="o">-</span> <span class="n">intervals</span><span class="p">[</span><span class="s2">"PI_low"</span><span class="p">]</span>
 <span class="n">display</span><span class="p">(</span><span class="n">intervals</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
 <span class="n">intervals</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">PROC</span> <span class="o">/</span> <span class="s2">"phase4_16_intervals.csv"</span><span class="p">)</span>
+<span class="n">ratio</span> <span class="o">=</span> <span class="n">intervals</span><span class="p">[</span><span class="s2">"PI_width"</span><span class="p">]</span> <span class="o">/</span> <span class="n">intervals</span><span class="p">[</span><span class="s2">"CI_width"</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"PI width / CI width: </span><span class="si">{</span><span class="n">ratio</span><span class="o">.</span><span class="n">min</span><span class="p">()</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> to </span><span class="si">{</span><span class="n">ratio</span><span class="o">.</span><span class="n">max</span><span class="p">()</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -8133,6 +8135,13 @@ a.anchor-link {
 </div>
 </div>
 </div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>PI width / CI width: 13.8 to 23.5
+</pre>
+</div>
+</div>
 </div>
 </div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c04">
@@ -8140,7 +8149,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [3]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [11]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">simple</span> <span class="o">=</span> <span class="n">smf</span><span class="o">.</span><span class="n">ols</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">Y</span><span class="si">}</span><span class="s2"> ~ luminal_score"</span><span class="p">,</span> <span class="n">co</span><span class="p">)</span><span class="o">.</span><span class="n">fit</span><span class="p">()</span>
@@ -8200,7 +8209,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p><strong>Interpretation.</strong> For the ER+/PR+/HER2− profile, the Integrated model gives a mean score of 4.21 (95% CI 4.13 to 4.29) and a 95% prediction interval of 2.34 to 6.09. For the triple-negative profile the mean is 5.44 (5.30 to 5.57) and the prediction interval 3.56 to 7.32. HC3 intervals for the means are almost the same. The two means are estimated precisely and differ clearly, while the ranges for single patients overlap widely. A prediction interval is more than ten times as wide as the matching confidence interval, and the three models differ little in either. All of this holds for the fitted model form.</p>
+<p><strong>Interpretation.</strong> For the ER+/PR+/HER2− profile, the Integrated model gives a mean score of 4.21 (95% CI 4.13 to 4.29) and a 95% prediction interval of 2.34 to 6.09. For the triple-negative profile the mean is 5.44 (5.30 to 5.57) and the prediction interval 3.56 to 7.32. HC3 intervals for the means are almost the same. The two means are estimated precisely and differ clearly, while the ranges for single patients overlap widely. A prediction interval is about 14 to 24 times as wide as the matching confidence interval, and the three models differ little in either. All of this holds for the fitted model form.</p>
 </div>
 </div>
 </div>
@@ -8220,7 +8229,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [4]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">co</span><span class="p">[</span><span class="s2">"subtype"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">select</span><span class="p">([</span><span class="n">co</span><span class="p">[</span><span class="s2">"HER2_pos"</span><span class="p">]</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="n">co</span><span class="p">[</span><span class="s2">"ER_pos"</span><span class="p">]</span> <span class="o">|</span> <span class="n">co</span><span class="p">[</span><span class="s2">"PR_pos"</span><span class="p">])</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="mi">1</span><span class="p">)],</span>
@@ -8235,6 +8244,8 @@ a.anchor-link {
 <span class="n">coverage</span> <span class="o">=</span> <span class="n">coverage</span><span class="o">.</span><span class="n">astype</span><span class="p">({</span><span class="s2">"n"</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="s2">"coverage"</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="s2">"below_interval"</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="s2">"above_interval"</span><span class="p">:</span> <span class="nb">int</span><span class="p">})</span>
 <span class="n">display</span><span class="p">(</span><span class="n">coverage</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
 <span class="n">coverage</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">PROC</span> <span class="o">/</span> <span class="s2">"phase4_16_pi_coverage.csv"</span><span class="p">)</span>
+<span class="n">n_below</span><span class="p">,</span> <span class="n">n_above</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">misses</span><span class="p">[</span><span class="s2">"below"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()),</span> <span class="nb">int</span><span class="p">(</span><span class="n">misses</span><span class="p">[</span><span class="s2">"above"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Below vs above, exact binomial test of 1:1: p = </span><span class="si">{</span><span class="n">stats</span><span class="o">.</span><span class="n">binomtest</span><span class="p">(</span><span class="n">n_below</span><span class="p">,</span><span class="w"> </span><span class="n">n_below</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">n_above</span><span class="p">,</span><span class="w"> </span><span class="mf">0.5</span><span class="p">)</span><span class="o">.</span><span class="n">pvalue</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -8305,6 +8316,13 @@ a.anchor-link {
 </div>
 </div>
 </div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Below vs above, exact binomial test of 1:1: p = 0.011
+</pre>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -8314,7 +8332,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p><strong>Interpretation.</strong> Overall coverage is 95.1%, but the misses are not balanced: 32 patients fall below their interval and 14 above, where about 23 on each side would be expected. The interval is symmetric, while the residuals have a longer lower tail. Coverage is 93.5% in HR+/HER2−, 96.9% in triple-negative and 98.9% in HER2-positive patients; one residual variance is used for all groups although the spread differs between them. The last two figures rest on only 5 and 2 patients outside the interval.</p>
+<p><strong>Interpretation.</strong> Overall coverage is 95.1%, but the misses are not balanced: 32 patients fall below their interval and 14 above, where about 23 on each side would be expected (exact binomial p ≈ 0.011; approximate, because the leave-one-out results are not fully independent). The interval is symmetric, while the residuals have a longer lower tail. Coverage is 93.5% in HR+/HER2−, 96.9% in triple-negative and 98.9% in HER2-positive patients; one residual variance is used for all groups although the spread differs between them. The last two figures rest on only 5 and 2 patients outside the interval.</p>
 </div>
 </div>
 </div>
@@ -8334,7 +8352,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [5]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [13]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">design</span><span class="p">(</span><span class="n">formula</span><span class="p">):</span>
@@ -8504,7 +8522,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [6]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [14]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mf">7.5</span><span class="p">,</span> <span class="mf">3.8</span><span class="p">))</span>
@@ -8547,7 +8565,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p><strong>Interpretation.</strong> Bootstrap standard errors agree closely with HC3 and are near the classical ones, and no coefficient changes its conclusion. ΔR² is 0.015 (95% percentile interval 0.004 to 0.035) with the linear term and 0.029 (0.015 to 0.054) with the squared term. A sample ΔR² tends to be slightly too high, because added variables raise R² even when they explain nothing; the gain in adjusted R², 0.014 for the linear model, allows for this. In either form the gain is small.</p>
+<p><strong>Interpretation.</strong> Bootstrap standard errors agree closely with HC3 and are near the classical ones, and no coefficient changes its conclusion. ΔR² is 0.015 (95% percentile interval 0.004 to 0.035) with the linear term and 0.029 (0.015 to 0.054) with the squared term. A sample ΔR² tends to be slightly too high, because added variables raise R² even when they explain nothing; adjusted R² penalises the extra predictors (gain 0.014 for the linear model), although it is not a full correction for in-sample optimism. In either form the gain is small.</p>
 </div>
 </div>
 </div>
@@ -8567,7 +8585,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [7]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [15]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">site</span> <span class="o">=</span> <span class="n">co</span><span class="p">[</span><span class="s2">"patient_submitter_id"</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">"-"</span><span class="p">)</span><span class="o">.</span><span class="n">str</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
@@ -8591,6 +8609,8 @@ a.anchor-link {
 <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">label</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">([</span><span class="s2">"linear"</span><span class="p">,</span> <span class="s2">"with squared term"</span><span class="p">]):</span>
     <span class="n">lo</span><span class="p">,</span> <span class="n">hi</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">percentile</span><span class="p">(</span><span class="n">boot_site</span><span class="p">[:,</span> <span class="n">k</span><span class="p">],</span> <span class="p">[</span><span class="mf">2.5</span><span class="p">,</span> <span class="mf">97.5</span><span class="p">])</span>
     <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"ΔR² (</span><span class="si">{</span><span class="n">label</span><span class="si">}</span><span class="s2">): </span><span class="si">{</span><span class="n">observed</span><span class="p">[</span><span class="o">-</span><span class="mi">2</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">k</span><span class="p">]</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2"> | site bootstrap 95% interval </span><span class="si">{</span><span class="n">lo</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2"> to </span><span class="si">{</span><span class="n">hi</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="n">sizes</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">bincount</span><span class="p">(</span><span class="n">codes</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Patients per site: median </span><span class="si">{</span><span class="n">np</span><span class="o">.</span><span class="n">median</span><span class="p">(</span><span class="n">sizes</span><span class="p">)</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2">, largest </span><span class="si">{</span><span class="n">sizes</span><span class="o">.</span><span class="n">max</span><span class="p">()</span><span class="si">}</span><span class="s2">, sites with one patient </span><span class="si">{</span><span class="p">(</span><span class="n">sizes</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -8703,6 +8723,7 @@ a.anchor-link {
 <pre>Cluster-robust test of the two molecular terms: F = 8.22, p = 0.00114
 ΔR² (linear): 0.0151 | site bootstrap 95% interval 0.0033 to 0.0357
 ΔR² (with squared term): 0.0295 | site bootstrap 95% interval 0.0130 to 0.0571
+Patients per site: median 10, largest 134, sites with one patient 9
 </pre>
 </div>
 </div>
@@ -8715,7 +8736,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p><strong>Interpretation.</strong> Allowing for correlation within 37 sites leaves every receptor and luminal conclusion unchanged; the age interval comes closer to 0. The molecular terms remain jointly different from 0 (p ≈ 0.001), and the site bootstrap gives almost the same intervals for ΔR². This accounts for dependence within sites; it does not adjust for differences in level between sites. With 37 sites of very unequal size, these results are approximate.</p>
+<p><strong>Interpretation.</strong> Allowing for correlation within 37 sites leaves every receptor and luminal conclusion unchanged; the age interval comes closer to 0. The molecular terms remain jointly different from 0 (p ≈ 0.001), and the site bootstrap gives almost the same intervals for ΔR². This accounts for dependence within sites; it does not adjust for differences in level between sites. The 37 sites are very unequal in size (median 10 patients, 9 sites with one patient, the largest with 134), so these results are approximate.</p>
 </div>
 </div>
 </div>
@@ -8726,7 +8747,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="5.-Additional-variable:-tumour-nuclei-percentage-(exploratory)">5. Additional variable: tumour-nuclei percentage (exploratory)<a class="anchor-link" href="#5.-Additional-variable:-tumour-nuclei-percentage-(exploratory)">¶</a></h2><p>Bulk RNA mixes tumour and other cells. The pathologist's tumour-nuclei percentage is added to both models. It was not part of the pre-set models, so this is exploratory.</p>
+<h2 id="5.-Additional-variable:-tumour-nuclei-percentage-(exploratory)">5. Additional variable: tumour-nuclei percentage (exploratory)<a class="anchor-link" href="#5.-Additional-variable:-tumour-nuclei-percentage-(exploratory)">¶</a></h2><p>Bulk RNA mixes tumour and other cells. The pathologist's tumour-nuclei percentage is added to both models. It was not part of the pre-set models, so this is exploratory. Both versions use the same 940 patients; the percentage has no missing values in the cohort.</p>
 </div>
 </div>
 </div>
@@ -8735,7 +8756,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [8]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [16]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">co</span><span class="p">[</span><span class="s2">"nuclei10"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">co</span><span class="p">[</span><span class="s2">"tumor_nuclei_pct"</span><span class="p">]</span> <span class="o">-</span> <span class="n">co</span><span class="p">[</span><span class="s2">"tumor_nuclei_pct"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span> <span class="o">/</span> <span class="mi">10</span>
@@ -8861,11 +8882,12 @@ a.anchor-link {
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="6.-Summary">6. Summary<a class="anchor-link" href="#6.-Summary">¶</a></h2><ul>
 <li>The three pre-set linear models explain 20% to 23% of the variance of the proliferation score.</li>
-<li>Adding the luminal score and <em>ERBB2</em> to age and receptor status raises R² from 0.215 to 0.230 (ΔR² = 0.015). The gain comes from the luminal score; <em>ERBB2</em> adds nothing visible once HER2 status is known.</li>
+<li>Adding the luminal score and <em>ERBB2</em> to age and receptor status raises R² from 0.215 to 0.230 (ΔR² = 0.015). The gain comes from the luminal score; <em>ERBB2</em> shows no detectable additional contribution once HER2 status is in the model (95% CI −0.055 to 0.048).</li>
 <li>The relation with the luminal score is curved. With the squared term ΔR² is 0.029.</li>
 <li>The luminal score and ER/PR status overlap strongly, so their separate coefficients are less precise than the joint effect.</li>
 <li>Means for given predictor values are estimated precisely; single patients are not predicted well (95% prediction intervals about 3.8 units wide, on a score with SD 1.08).</li>
 <li>The main result holds with HC3 errors, patient and site resampling, and with tumour-nuclei percentage added.</li>
+<li>The score and the molecular predictors come from the same RNA-Seq profile, so technical effects of a sample can affect both and may account for part of the association.</li>
 <li>These are associations in an observational cohort, not causal effects.</li>
 </ul>
 </div>
